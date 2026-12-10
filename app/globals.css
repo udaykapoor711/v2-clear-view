@@ -1452,20 +1452,6 @@ a.svc-card:hover {
   position: sticky;
   top: calc(var(--header-h) + 24px);
 }
-.help-card__avatars {
-  display: flex;
-  margin-bottom: 18px;
-}
-.help-card__avatars img {
-  width: 56px;
-  height: 56px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 3px solid var(--mist);
-}
-.help-card__avatars img + img {
-  margin-left: -14px;
-}
 .help-card h3 {
   font-size: var(--text-xl);
 }
@@ -1734,17 +1720,12 @@ a.svc-card:hover {
   background: var(--paper);
   border: 1px solid var(--line);
 }
-.member__photo {
-  position: relative;
-  aspect-ratio: 1 / 1;
-  background: var(--mist-deep);
-}
-.member__photo img {
-  object-fit: cover;
-  object-position: center 20%;
+.member {
+  border-top: 4px solid var(--accent);
 }
 .member__body {
-  padding: 20px 22px 22px;
+  display: block;
+  padding: 24px 24px 26px;
 }
 .member h3 {
   font-size: var(--text-lg);

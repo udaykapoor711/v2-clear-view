@@ -107,11 +107,11 @@ export const timeline = [
   { year: "2017", title: "The office grows", body: "In May 2017 Christina Giddens becomes full-time office manager, the cheerful voice you hear on the phone." },
 ] as const;
 
-// Names and roles are VERIFIED. Photos are PLACEHOLDER Unsplash portraits: replace with real team photos.
+// Names and roles are VERIFIED (README section 2.1).
 export const team = [
-  { name: "Clarissa Knight", role: "Owner", note: "Joined as CFO in 2005 and bought the company in July 2008. Keeps the founder's traditions alive.", photo: "/images/team-clarissa.jpg" },
-  { name: "John Giddens", role: "Lead Technician", note: "The first full-time technician Clarissa hired. Now leads the crew on every job.", photo: "/images/team-john.jpg" },
-  { name: "Christina Giddens", role: "Office Manager", note: "Full-time since May 2017. The cheerful voice you'll hear when you call.", photo: "/images/team-christina.jpg" },
+  { name: "Clarissa Knight", role: "Owner", note: "Joined as CFO in 2005 and bought the company in July 2008. Keeps the founder's traditions alive." },
+  { name: "John Giddens", role: "Lead Technician", note: "The first full-time technician Clarissa hired. Now leads the crew on every job." },
+  { name: "Christina Giddens", role: "Office Manager", note: "Full-time since May 2017. The cheerful voice you'll hear when you call." },
 ] as const;
 
 export const faqs = [

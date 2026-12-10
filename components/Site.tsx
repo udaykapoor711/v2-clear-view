@@ -284,10 +284,6 @@ export function Faq({ items = allFaqs, aside = true }: { items?: typeof allFaqs;
         </div>
         {aside && (
           <aside className="help-card">
-            <div className="help-card__avatars" aria-hidden="true">
-              <Image src="/images/team-christina.jpg" alt="" width={56} height={56} />
-              <Image src="/images/team-john.jpg" alt="" width={56} height={56} />
-            </div>
             <h3>Still wondering?</h3>
             <p>Christina in the office is happy to answer anything we haven&apos;t covered here.</p>
             <div className="help-card__actions">

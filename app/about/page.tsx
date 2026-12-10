@@ -99,9 +99,6 @@ export default function AboutPage() {
           <div className="team">
             {team.map((m) => (
               <figure key={m.name} className="member reveal">
-                <div className="member__photo">
-                  <Image src={m.photo} alt={`Portrait of ${m.name}`} fill sizes="(max-width: 900px) 100vw, 33vw" />
-                </div>
                 <figcaption className="member__body">
                   <span className="member__role">{m.role}</span>
                   <h3>{m.name}</h3>
