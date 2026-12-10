@@ -1,0 +1,270 @@
+# Comprehensive Website Analysis & Client Business Understanding
+
+## Website URL
+https://clearviewcoastal.com/
+
+## Role
+
+Act as a Senior Business Analyst, Website Strategist, UX Researcher, and Technical Consultant.
+
+Conduct an in-depth analysis of the provided website to understand the client's business, vision, offerings, target audience, business objectives, and how the website supports those objectives.
+
+## Primary Objective
+
+Create a comprehensive, well-structured `README.md` file that provides complete business and website context. The document should be detailed enough for a developer, designer, project manager, or AI coding agent to understand the client and their requirements without having to independently explore the entire website.
+
+## Scope of Analysis
+
+### 1. Business & Client Overview
+
+- Who is the client?
+- What does the business do?
+- What is the client's vision and mission?
+- What products and services does the business offer?
+- What problems does the business solve?
+- Who is the target audience?
+- What geographical locations does the business serve?
+- What is the business's unique selling proposition (USP)?
+- What differentiates the business from competitors?
+- How does the business generate revenue, if identifiable?
+
+### 2. Business Objectives
+
+Identify the primary and secondary objectives of the website, including:
+
+- Lead generation
+- Customer acquisition
+- Brand awareness
+- Product or service promotion
+- Customer education
+- Building credibility and trust
+- Customer engagement
+- Conversion opportunities
+- Long-term business objectives
+
+Explain how the website's content, features, and structure contribute to these objectives.
+
+### 3. Complete Website Sitemap
+
+Discover all publicly accessible pages through the website navigation, footer, internal links, and XML sitemap, where available.
+
+Create a structured table containing:
+
+| Page Name | URL | Page Type | Primary Objective | Target Audience | Primary CTA | Business Importance |
+|---|---|---|---|---|---|---|
+
+Include main pages, service pages, landing pages, blog pages, contact pages, legal pages, and relevant subpages.
+
+### 4. Detailed Page-by-Page Walkthrough
+
+For every discovered page, provide a comprehensive breakdown covering:
+
+- Page name and URL
+- Purpose of the page
+- Primary and secondary objectives
+- Target audience
+- Section-by-section content breakdown
+- Important messaging and information
+- Products or services highlighted
+- Calls to action (CTAs)
+- Forms and interactive elements
+- Images and visual assets
+- Trust-building elements
+- Internal and external links
+- Expected user actions
+- Contribution to overall business objectives
+
+Analyze every meaningful section rather than providing only a high-level page summary.
+
+### 5. Products & Services Analysis
+
+For each product or service offered by the business, document:
+
+- Name and description
+- Key features
+- Customer benefits
+- Problems addressed
+- Intended customers
+- Pricing information, if available
+- Service process
+- Related pages
+- Associated conversion opportunities
+
+### 6. Client-Critical Information
+
+Identify and categorize the information that is most important to the client and must be preserved during any website redesign, redevelopment, or migration.
+
+Include:
+
+- Business identity and branding
+- Contact details
+- Service descriptions
+- Service locations
+- Business values and commitments
+- Certifications and accreditations
+- Testimonials and customer reviews
+- Portfolio and previous projects
+- Legal and compliance information
+- Pricing and promotional information
+- Lead generation forms
+- Important marketing messages
+- SEO-critical content
+
+Assign each item a priority:
+
+- **Critical:** Must be preserved.
+- **High:** Important to business operations or conversions.
+- **Medium:** Supports the overall user experience.
+- **Low:** Supplementary or optional information.
+
+Explain why each item is important from the client's business perspective.
+
+### 7. User Journey & Conversion Flow
+
+Analyze how different types of visitors interact with the website.
+
+Document:
+
+- Common entry points
+- Navigation patterns
+- Information discovery
+- Customer decision-making process
+- Trust-building touchpoints
+- Lead generation funnels
+- Contact and enquiry processes
+- Potential conversion barriers
+
+Provide representative user journeys from the initial website visit to the desired business outcome.
+
+### 8. Branding & Design Analysis
+
+Document the website's existing brand identity and visual characteristics:
+
+- Brand personality
+- Tone of voice
+- Color palette
+- Typography
+- Imagery and photography
+- Layout patterns
+- Reusable UI components
+- Navigation structure
+- Visual hierarchy
+- Responsive design
+- Overall user experience
+
+Identify which branding elements are essential to maintain consistency with the client's identity.
+
+### 9. Functional & Technical Analysis
+
+Identify the website's existing functionality and technical characteristics, where publicly observable:
+
+- Forms and lead capture mechanisms
+- Navigation and menus
+- Interactive components
+- Third-party integrations
+- Social media integrations
+- Content management capabilities
+- SEO metadata and heading structure
+- Accessibility considerations
+- Mobile responsiveness
+- Website technology stack, if identifiable
+- External dependencies
+
+Clearly distinguish verified functionality from assumptions.
+
+### 10. Content Inventory & Migration Requirements
+
+Create a comprehensive inventory of important website content and assets.
+
+Document what should be:
+
+- Preserved as-is
+- Updated or improved
+- Restructured
+- Consolidated
+- Reviewed with the client before removal
+
+Highlight business-critical content that must not be lost during redevelopment.
+
+### 11. Observations & Improvement Opportunities
+
+Identify potential improvements related to:
+
+- Website structure
+- User experience
+- Content clarity
+- Brand communication
+- Lead generation
+- Conversion optimization
+- Accessibility
+- Mobile experience
+- SEO
+- Performance
+
+Categorize recommendations by business impact and implementation priority.
+
+Keep recommendations separate from existing website functionality and confirmed client requirements.
+
+### 12. Client Discovery Questions
+
+Identify information that cannot be reliably determined from the website alone.
+
+Prepare relevant questions for the client regarding:
+
+- Business priorities
+- Target audience
+- Future business objectives
+- Service offerings
+- Branding preferences
+- Website requirements
+- Desired functionality
+- Conversion goals
+- Content accuracy
+
+### 13. Executive Summary
+
+Conclude the document with a concise but meaningful summary covering:
+
+- What the client does
+- What the client wants to achieve
+- What the website communicates
+- The most important pages and features
+- Critical business requirements
+- What must be preserved during redevelopment
+- Key improvement opportunities
+- Outstanding questions requiring client confirmation
+
+## Research & Analysis Guidelines
+
+- Thoroughly explore the website and all discoverable public pages.
+- Do not limit the analysis to the homepage.
+- Inspect the actual content of each page rather than relying on page titles alone.
+- Follow relevant internal links and inspect the sitemap where available.
+- Avoid generic observations that could apply to any website.
+- Support findings with relevant page URLs and specific website evidence.
+- Distinguish between verified facts, inferred business objectives, recommendations, and unknown information.
+- Do not fabricate business details, client intentions, technical functionality, or requirements.
+- Document inaccessible pages and any limitations encountered during the analysis.
+- Prioritize understanding the client's business over purely technical or visual observations.
+
+## Expected Deliverable
+
+Generate a single, comprehensive Markdown file named `README.md`.
+
+The document must include:
+
+- A table of contents
+- Clear headings and subheadings
+- Detailed page-by-page analysis
+- Structured tables where appropriate
+- Business requirement priorities
+- Website sitemap
+- User journey descriptions
+- Content preservation requirements
+- Evidence and source URLs
+- Open questions and assumptions
+- Executive summary
+
+The final README should serve as a standalone business context, website documentation, and knowledge base for future website redesign, development, content migration, and AI-assisted implementation.
+
+Be thorough, specific, evidence-driven, and business-oriented. Do not sacrifice meaningful detail for brevity.
